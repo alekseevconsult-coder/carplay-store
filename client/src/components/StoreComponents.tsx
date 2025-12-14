@@ -111,7 +111,7 @@ export function Navbar() {
         <nav className="hidden md:flex items-center gap-8">
           <Link href="/"><span className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors cursor-pointer">Home</span></Link>
           <Link href="/catalog"><span className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors cursor-pointer">Catalog</span></Link>
-          <Link href="/support"><span className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors cursor-pointer">Support</span></Link>
+          <Link href="/blog"><span className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors cursor-pointer">Blog</span></Link>
         </nav>
         <div className="flex items-center gap-4">
           <Button variant="ghost" size="icon" className="text-white hover:text-primary">

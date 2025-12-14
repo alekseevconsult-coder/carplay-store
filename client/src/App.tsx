@@ -4,9 +4,14 @@ import Catalog from "@/pages/Catalog";
 import Home from "@/pages/Home";
 import NotFound from "@/pages/NotFound";
 import ProductDetail from "@/pages/ProductDetail";
+import Blog from "@/pages/Blog";
+import BlogPost from "@/pages/BlogPost";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import { CyberBackground } from "./components/CyberBackground";
+import { CompatibilityChecker } from "./components/CompatibilityChecker";
+import { SocialProofToast } from "./components/ConversionBoosters";
 
 function Router() {
   return (
@@ -14,6 +19,8 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/catalog" component={Catalog} />
       <Route path="/product/:id" component={ProductDetail} />
+      <Route path="/blog" component={Blog} />
+      <Route path="/blog/:id" component={BlogPost} />
       <Route path="/404" component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
@@ -26,8 +33,11 @@ function App() {
     <ErrorBoundary>
       <ThemeProvider defaultTheme="dark">
         <TooltipProvider>
+          <CyberBackground />
           <Toaster />
           <Router />
+          <CompatibilityChecker />
+          <SocialProofToast />
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>
