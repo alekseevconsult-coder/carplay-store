@@ -12,8 +12,9 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import { CyberBackground } from "./components/CyberBackground";
 import { CompatibilityChecker } from "./components/CompatibilityChecker";
 import { SocialProofToast } from "./components/ConversionBoosters";
-
+import { AISalesChat } from "./components/AISalesChat";
 function Router() {
+  // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
       <Route path="/" component={Home} />
@@ -38,6 +39,7 @@ function App() {
           <Router />
           <CompatibilityChecker />
           <SocialProofToast />
+          <AISalesChat />
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>

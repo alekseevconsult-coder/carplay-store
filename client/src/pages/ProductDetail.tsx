@@ -1,5 +1,7 @@
 import { FeatureSection, Footer, Navbar } from "@/components/StoreComponents";
 import { Button } from "@/components/ui/button";
+import { StickyMobileCart } from "@/components/ConversionBoosters";
+import { toast } from "sonner";
 import { products } from "@/lib/products";
 import { Check, ChevronLeft, Minus, Plus, ShieldCheck, ShoppingCart, Star, Truck } from "lucide-react";
 import { useState } from "react";
@@ -120,7 +122,11 @@ export default function ProductDetail() {
                       <Plus className="h-4 w-4" />
                     </button>
                   </div>
-                  <Button size="lg" className="flex-1 h-14 text-lg bg-primary hover:bg-primary/90 text-primary-foreground cyber-glow">
+                  <Button 
+                    size="lg" 
+                    className="flex-1 h-14 text-lg bg-primary hover:bg-primary/90 text-primary-foreground cyber-glow"
+                    onClick={() => toast.success(`Added ${quantity}x ${product.name} to cart!`)}
+                  >
                     <ShoppingCart className="mr-2 h-5 w-5" />
                     Add to Cart - ${(product.price * quantity).toFixed(2)}
                   </Button>
@@ -149,6 +155,7 @@ export default function ProductDetail() {
       </main>
 
       <Footer />
+      <StickyMobileCart price={product.price * quantity} onAdd={() => toast.success(`Added ${quantity}x ${product.name} to cart!`)} />
     </div>
   );
 }
