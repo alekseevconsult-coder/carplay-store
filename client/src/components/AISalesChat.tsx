@@ -14,7 +14,6 @@ type Message = {
 
 export function AISalesChat() {
   const [isOpen, setIsOpen] = useState(false);
-  const [hasShownProactive, setHasShownProactive] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
     {
       role: "assistant",
@@ -55,21 +54,6 @@ export function AISalesChat() {
       handleSend();
     }
   };
-
-  // Proactive engagement after 15 seconds on site
-  useEffect(() => {
-    if (!isOpen && !hasShownProactive) {
-      const timer = setTimeout(() => {
-        setIsOpen(true);
-        setHasShownProactive(true);
-        setMessages([{
-          role: "assistant",
-          content: "Hi there! 👋 I noticed you're browsing our wireless CarPlay adapters. I'm here to help you find the perfect match for your car!\n\n**I can help you with:**\n- Checking compatibility with your vehicle\n- Comparing different models\n- Answering technical questions\n- Finding the best deal\n\nWhat's your car make and model?"
-        }]);
-      }, 15000);
-      return () => clearTimeout(timer);
-    }
-  }, [isOpen, hasShownProactive]);
 
   useEffect(() => {
     if (scrollRef.current) {

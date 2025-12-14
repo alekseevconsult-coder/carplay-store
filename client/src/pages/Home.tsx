@@ -1,6 +1,5 @@
 import { FeatureSection, Footer, Navbar, ProductCard } from "@/components/StoreComponents";
 import { Button } from "@/components/ui/button";
-import { ActivityFeed, TrustBadges, SocialProofCounter, ExitIntentPopup } from "@/components/ConversionOptimization";
 import { products } from "@/lib/products";
 import { ArrowRight, ChevronRight, ShieldCheck, Truck, Wifi } from "lucide-react";
 import { Link } from "wouter";
@@ -75,13 +74,6 @@ export default function Home() {
 
         {/* Features Section */}
         <FeatureSection />
-        
-        {/* Trust Badges */}
-        <section className="py-12 bg-black/10">
-          <div className="container">
-            <TrustBadges />
-          </div>
-        </section>
 
         {/* Featured Products */}
         <section className="py-24 bg-black/20">
@@ -170,8 +162,6 @@ export default function Home() {
       </main>
 
       <Footer />
-      <ActivityFeed />
-      <ExitIntentPopup />
     </div>
   );
 }

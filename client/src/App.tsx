@@ -1,7 +1,11 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Catalog from "@/pages/Catalog";
-import Home from "@/pages/Home";
+import Home from "./pages/Home";
+import HomeVariantA from "./pages/HomeVariantA";
+import HomeVariantB from "./pages/HomeVariantB";
+import HomeVariantC from "./pages/HomeVariantC";
+import DesignSelector from "./pages/DesignSelector";
 import NotFound from "@/pages/NotFound";
 import ProductDetail from "@/pages/ProductDetail";
 import Blog from "@/pages/Blog";
@@ -17,8 +21,11 @@ function Router() {
   // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
-      <Route path="/" component={Home} />
-      <Route path="/catalog" component={Catalog} />
+      <Route path={"/"} component={Home} />
+      <Route path="/design-selector" component={DesignSelector} />
+      <Route path="/variant-a" component={HomeVariantA} />
+      <Route path="/variant-b" component={HomeVariantB} />
+      <Route path="/variant-c" component={HomeVariantC} />     <Route path="/catalog" component={Catalog} />
       <Route path="/product/:id" component={ProductDetail} />
       <Route path="/blog" component={Blog} />
       <Route path="/blog/:id" component={BlogPost} />
