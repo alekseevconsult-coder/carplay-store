@@ -1,5 +1,6 @@
 import { FeatureSection, Footer, Navbar } from "@/components/StoreComponents";
 import { Button } from "@/components/ui/button";
+import { StockIndicator, CountdownTimer, TrendingBadge } from "@/components/ConversionOptimization";
 import { StickyMobileCart } from "@/components/ConversionBoosters";
 import { toast } from "sonner";
 import { products } from "@/lib/products";
@@ -103,6 +104,12 @@ export default function ProductDetail() {
                     </div>
                   ))}
                 </div>
+              </div>
+
+              {/* Stock & Urgency */}
+              <div className="space-y-4">
+                <StockIndicator stock={Math.floor(Math.random() * 10) + 5} total={20} />
+                <CountdownTimer endTime={new Date(Date.now() + 24 * 60 * 60 * 1000)} />
               </div>
 
               <div className="pt-8 border-t border-white/10 space-y-6">
