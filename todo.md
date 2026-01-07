@@ -9,3 +9,8 @@
 - [x] Integrate chat widget into store pages
 - [x] Test AI upselling and product recommendations
 - [x] Final visual polish and conversion optimization
+
+## Publication Preparation
+
+- [ ] Create checkpoint with integrated market research portal
+- [ ] Guide user to publish via Manus UI

@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import HomeVariantA from "./pages/HomeVariantA";
 import HomeVariantB from "./pages/HomeVariantB";
 import HomeVariantC from "./pages/HomeVariantC";
+import Research from "./pages/Research";
 import DesignSelector from "./pages/DesignSelector";
 import NotFound from "@/pages/NotFound";
 import ProductDetail from "@/pages/ProductDetail";
@@ -23,6 +24,7 @@ function Router() {
     <Switch>
       <Route path={"/"} component={Home} />
       <Route path="/design-selector" component={DesignSelector} />
+      <Route path="/research" component={Research} />
       <Route path="/variant-a" component={HomeVariantA} />
       <Route path="/variant-b" component={HomeVariantB} />
       <Route path="/variant-c" component={HomeVariantC} />     <Route path="/catalog" component={Catalog} />
