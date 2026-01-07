@@ -1,4 +1,11 @@
 import { FeatureSection, Footer, Navbar, ProductCard } from "@/components/StoreComponents";
+import { 
+  CarCompatibilityFinder, 
+  InstallationSimulator, 
+  GuaranteeCalculator, 
+  ExpertComparisonTool, 
+  LiveSuccessStories 
+} from "@/components/ConversionBlocks";
 import { Button } from "@/components/ui/button";
 import { products } from "@/lib/products";
 import { ArrowRight, ChevronRight, ShieldCheck, Truck, Wifi } from "lucide-react";
@@ -142,6 +149,21 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* Conversion Block 1: Car Compatibility Finder */}
+        <CarCompatibilityFinder />
+
+        {/* Conversion Block 2: Installation Simulator */}
+        <InstallationSimulator />
+
+        {/* Conversion Block 3: Money-Back Guarantee Calculator */}
+        <GuaranteeCalculator />
+
+        {/* Conversion Block 4: Expert Comparison Tool */}
+        <ExpertComparisonTool />
+
+        {/* Conversion Block 5: Live Success Stories */}
+        <LiveSuccessStories />
 
         {/* CTA Section */}
         <section className="py-24 relative">
