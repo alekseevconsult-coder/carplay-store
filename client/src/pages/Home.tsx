@@ -6,6 +6,16 @@ import {
   ExpertComparisonTool, 
   LiveSuccessStories 
 } from "@/components/ConversionBlocks";
+import { UGCVideoStories, InstagramFeed } from "@/components/UGCContent";
+import { 
+  ExitIntentPopup,
+  UrgencyBanner,
+  RecentPurchaseNotification,
+  TrustBadgesBar,
+  LiveChatWidget,
+  FAQSection,
+  ReferralBanner
+} from "@/components/ConversionOptimization";
 import { Button } from "@/components/ui/button";
 import { products } from "@/lib/products";
 import { ArrowRight, ChevronRight, ShieldCheck, Truck, Wifi } from "lucide-react";
@@ -16,6 +26,18 @@ export default function Home() {
 
   return (
     <div className="min-h-screen flex flex-col bg-background text-foreground font-sans selection:bg-primary selection:text-primary-foreground">
+      {/* Urgency Banner */}
+      <UrgencyBanner />
+      
+      {/* Exit Intent Popup */}
+      <ExitIntentPopup />
+      
+      {/* Recent Purchase Notifications */}
+      <RecentPurchaseNotification />
+      
+      {/* Live Chat Widget */}
+      <LiveChatWidget />
+      
       <Navbar />
       
       <main className="flex-1">
@@ -164,6 +186,21 @@ export default function Home() {
 
         {/* Conversion Block 5: Live Success Stories */}
         <LiveSuccessStories />
+
+        {/* UGC Video Success Stories */}
+        <UGCVideoStories />
+
+        {/* Instagram Feed */}
+        <InstagramFeed />
+
+        {/* Trust Badges */}
+        <TrustBadgesBar />
+
+        {/* FAQ Section */}
+        <FAQSection />
+
+        {/* Referral Program */}
+        <ReferralBanner />
 
         {/* CTA Section */}
         <section className="py-24 relative">

@@ -2,6 +2,7 @@ import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Catalog from "@/pages/Catalog";
 import Home from "./pages/Home";
+import { CartPage, CheckoutPage, FloatingCartButton } from "./components/ShoppingCart";
 import HomeVariantA from "./pages/HomeVariantA";
 import HomeVariantB from "./pages/HomeVariantB";
 import HomeVariantC from "./pages/HomeVariantC";
@@ -22,7 +23,9 @@ function Router() {
   // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
-      <Route path={"/"} component={Home} />
+      <Route path="/" component={Home} />
+      <Route path="/cart" component={CartPage} />
+      <Route path="/checkout" component={CheckoutPage} />
       <Route path="/design-selector" component={DesignSelector} />
       <Route path="/research" component={Research} />
       <Route path="/variant-a" component={HomeVariantA} />
@@ -34,6 +37,9 @@ function Router() {
       <Route path="/404" component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
+      
+      {/* Floating Cart Button */}
+      <FloatingCartButton />
     </Switch>
   );
 }
