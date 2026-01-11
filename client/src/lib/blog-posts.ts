@@ -7,6 +7,7 @@ export interface BlogPost {
   image: string;
   readTime: string;
   category: string;
+  author?: string;
 }
 
 export const blogPosts: BlogPost[] = [
@@ -18,6 +19,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/hero-main.png",
     readTime: "8 min read",
     category: "Guides",
+    author: "Alex Chen",
     content: `
       <h2>Why Go Wireless?</h2>
       <p>In 2025, plugging in your phone every time you get in the car feels archaic. Wireless CarPlay adapters have revolutionized the driving experience by automatically connecting your phone as soon as you start the engine.</p>
@@ -49,6 +51,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/category-aibox.png",
     readTime: "6 min read",
     category: "Comparisons",
+    author: "Sarah Johnson",
     content: `
       <h2>The Core Difference</h2>
       <p>While both devices provide wireless connectivity, they serve very different purposes.</p>
@@ -73,6 +76,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/feature-speed.png",
     readTime: "4 min read",
     category: "Support",
+    author: "Mike Rodriguez",
     content: `
       <h2>1. Bluetooth Conflict</h2>
       <p><strong>The Issue:</strong> Your phone is trying to connect to the car's native Bluetooth and the adapter simultaneously.</p>

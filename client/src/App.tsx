@@ -1,7 +1,11 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { QuickPurchaseProvider } from "@/components/QuickPurchase";
 import Catalog from "@/pages/Catalog";
 import Home from "./pages/Home";
+import ProductPage from "./pages/ProductPage";
+import BlogModern from "./pages/BlogModern";
+import AdminPanel from "./pages/AdminPanel";
 import { CartPage, CheckoutPage, FloatingCartButton } from "./components/ShoppingCart";
 import HomeVariantA from "./pages/HomeVariantA";
 import HomeVariantB from "./pages/HomeVariantB";
@@ -30,10 +34,11 @@ function Router() {
       <Route path="/research" component={Research} />
       <Route path="/variant-a" component={HomeVariantA} />
       <Route path="/variant-b" component={HomeVariantB} />
-      <Route path="/variant-c" component={HomeVariantC} />     <Route path="/catalog" component={Catalog} />
-      <Route path="/product/:id" component={ProductDetail} />
-      <Route path="/blog" component={Blog} />
+      <Route path="/variant-c" component={HomeVariantC} />      <Route path="/catalog" component={Catalog} />
+      <Route path="/product/:id" component={ProductPage} />      <Route path="/product/:id" component={ProductDetail} />
+      <Route path="/blog" component={BlogModern} />
       <Route path="/blog/:id" component={BlogPost} />
+      <Route path="/admin" component={AdminPanel} />
       <Route path="/404" component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
@@ -48,6 +53,7 @@ function App() {
   return (
     <ErrorBoundary>
       <ThemeProvider defaultTheme="dark">
+        <QuickPurchaseProvider>
         <TooltipProvider>
           <CyberBackground />
           <Toaster />
@@ -56,6 +62,7 @@ function App() {
           <SocialProofToast />
           <AISalesChat />
         </TooltipProvider>
+        </QuickPurchaseProvider>
       </ThemeProvider>
     </ErrorBoundary>
   );
